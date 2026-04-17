@@ -1,0 +1,11 @@
+body {
+    background-color: goldenrod;
+
+}
+
+h1 {
+    text-align: center;
+    border: 2px solid black;
+    background-color: goldenrod;
+    padding: 12px;
+}
