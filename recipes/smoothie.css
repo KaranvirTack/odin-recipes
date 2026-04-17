@@ -2,3 +2,10 @@ body {
     background-color: yellow;
 
 }
+
+h1 {
+    text-align: center;
+    border: 2px solid red;
+    background-color: yellow;
+    padding: 12px;
+}
